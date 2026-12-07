@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Солодовніков Олександр, ІСОм-26з">
+  <title>Завдання 12</title>
+  <style>
+    input[type="radio"] { display: inline-block; }
+    button { display: inline-block; width: auto; }
+    fieldset { width: 400px; }
+  </style>
+</head>
+<body>
+<main>
+  <!-- Завдання 12. 30.10.2026 (оновлено 07.12.2026). Солодовніков Олександр. Кнопка reset очищає форму, submit надсилає дані методом POST (тестовий сервер httpbin.org повертає отримані дані). -->
+  <h2>Запис на курси</h2>
+  <hr>
+  <form action="https://httpbin.org/post" method="post">
+    <p>
+      <label for="first">Ім'я:</label><br>
+      <input type="text" id="first" name="first_name">
+    </p>
+    <p>
+      <label for="last">Прізвище:</label><br>
+      <input type="text" id="last" name="last_name">
+    </p>
+    <fieldset>
+      <legend>Мова програмування:</legend>
+      <p><label><input type="radio" name="lang" value="cpp" checked> C++</label></p>
+      <p><label><input type="radio" name="lang" value="php"> PHP</label></p>
+      <p><label><input type="radio" name="lang" value="python"> Python</label></p>
+    </fieldset>
+    <p>
+      <label for="info">Додаткова інформація:</label><br>
+      <textarea id="info" name="info" rows="4" cols="35">Є досвід програмування на C++</textarea>
+    </p>
+    <p>
+      <label for="secret">Секретне слово:</label><br>
+      <input type="password" id="secret" name="secret" autocomplete="new-password">
+    </p>
+    <p>
+      <button type="submit">Надіслати</button>
+      <button type="reset">Очистити</button>
+    </p>
+  </form>
+
+</main>
+</body>
+</html>

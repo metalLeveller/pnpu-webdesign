@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <!-- Лабораторна робота 2. Солодовніков Олександр, група ІСОм-26з. Версія 1: 30.10.2026, версія 2: 07.12.2026 -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Лабораторна робота 2 з дисципліни «Основи вебдизайну»: 12 завдань з HTML">
+  <meta name="author" content="Солодовніков Олександр, ІСОм-26з">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234338ca'/%3E%3Cpath d='M12 11l-5 5 5 5M20 11l5 5-5 5' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <title>Лабораторна робота 2. Основи вебдизайну</title>
+  <style>
+    :root {
+      --bg: #f3f4f8; --surface: #ffffff; --border: #e2e5ee; --text: #1c2230; --muted: #5a6376;
+      --primary: #4338ca; --chip: #eef0fb; --chip-text: #3730a3;
+      --shadow: 0 1px 2px rgb(16 24 40 / 0.05), 0 8px 24px rgb(16 24 40 / 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1117; --surface: #171a23; --border: #2b3142; --text: #e8eaf0; --muted: #a0a8ba;
+        --primary: #8b93f8; --chip: #22263a; --chip-text: #c3c8fd;
+        --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.25);
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.5; color: var(--text); background: var(--bg); }
+    .page { max-width: 1040px; margin: 0 auto; padding: 48px 20px 32px; }
+    .eyebrow { margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--primary); }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.15; letter-spacing: -0.02em; }
+    .subtitle { margin: 8px 0 0; max-width: 640px; color: var(--muted); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 20px 0 32px; padding: 0; list-style: none; font-size: 14px; color: var(--muted); }
+    .meta strong { color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+    .grid > li { position: relative; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); transition: border-color 0.15s, transform 0.15s; }
+    .grid > li:hover { border-color: var(--primary); transform: translateY(-2px); }
+    .card { display: flex; flex: 1; flex-direction: column; gap: 6px; padding: 20px 20px 12px; color: inherit; text-decoration: none; border-radius: 14px; }
+    .card:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+    .num { font-size: 13px; font-weight: 700; color: var(--primary); }
+    .card-title { font-size: 18px; font-weight: 700; }
+    .card-text { font-size: 14px; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0 20px 20px; list-style: none; }
+    .tags code { display: inline-block; padding: 2px 8px; font-size: 12px; color: var(--chip-text); background: var(--chip); border-radius: 999px; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    footer { margin-top: 32px; font-size: 13px; text-align: center; color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) { .grid > li { transition: none; } .grid > li:hover { transform: none; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="eyebrow">Лабораторна робота 2 · Основи вебдизайну</p>
+      <h1>12 завдань з HTML</h1>
+      <p class="subtitle">Кожна сторінка відтворює зразок із завдання: форматування тексту, зображення, списки, спеціальні символи, таблиця і форма.</p>
+      <ul class="meta">
+        <li>Виконав: <strong>Солодовніков Олександр</strong></li>
+        <li>Група: <strong>ІСОм-26з</strong></li>
+        <li>ПНПУ імені В. Г. Короленка, 2026</li>
+      </ul>
+    </header>
+    <main>
+      <h2 class="visually-hidden">Завдання</h2>
+      <ol class="grid">
+      <li>
+        <a class="card" href="task01.html">
+          <span class="num" aria-hidden="true">01</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 1. </span>Вірш</span>
+          <span class="card-text">Форматування тексту і різниця між фізичними та логічними тегами (пояснення в коментарі).</span>
+          <span class="visually-hidden">Теги: h1, p, br, b, strong, i, em.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>h1</code></li><li><code>p</code></li><li><code>br</code></li><li><code>b</code></li><li><code>strong</code></li><li><code>i</code></li><li><code>em</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task02.html">
+          <span class="num" aria-hidden="true">02</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 2. </span>Думи мої</span>
+          <span class="card-text">Вірш із горизонтальними лініями; умова завдання записана в коментарях, прізвище автора дрібнішим шрифтом.</span>
+          <span class="visually-hidden">Теги: h2, hr, p, br, small, i.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>h2</code></li><li><code>hr</code></li><li><code>p</code></li><li><code>br</code></li><li><code>small</code></li><li><code>i</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task03.html">
+          <span class="num" aria-hidden="true">03</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 3. </span>Зображення з підказкою</span>
+          <span class="card-text">Постер з альтернативним текстом і спливаючою підказкою, розмір зображення не змінено.</span>
+          <span class="visually-hidden">Теги: img, alt, title.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>img</code></li><li><code>alt</code></li><li><code>title</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task04.html">
+          <span class="num" aria-hidden="true">04</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 4. </span>Структура проєкту</span>
+          <span class="card-text">Маркований список папок і файлів сайту.</span>
+          <span class="visually-hidden">Теги: h2, ul, li.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>h2</code></li><li><code>ul</code></li><li><code>li</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task05.html">
+          <span class="num" aria-hidden="true">05</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 5. </span>Статті</span>
+          <span class="card-text">Нумерований список посилань-якорів із зображенням над ним.</span>
+          <span class="visually-hidden">Теги: ol, li, a, img.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>ol</code></li><li><code>li</code></li><li><code>a</code></li><li><code>img</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task06.html">
+          <span class="num" aria-hidden="true">06</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 6. </span>Генератори</span>
+          <span class="card-text">Вкладені списки трьох рівнів; квадратні маркери третього рівня задано через CSS.</span>
+          <span class="visually-hidden">Теги: ul, li, a, list-style-type.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>ul</code></li><li><code>li</code></li><li><code>a</code></li><li><code>list-style-type</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task07.html">
+          <span class="num" aria-hidden="true">07</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 7. </span>Цитата</span>
+          <span class="card-text">Цитата з джерелом і знаком ©, введеним як символ Unicode.</span>
+          <span class="visually-hidden">Теги: blockquote, q, cite, hr.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>blockquote</code></li><li><code>q</code></li><li><code>cite</code></li><li><code>hr</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task08.html">
+          <span class="num" aria-hidden="true">08</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 8. </span>Код програми</span>
+          <span class="card-text">Фрагмент коду з відступами з нерозривних пробілів і екранованими знаками.</span>
+          <span class="visually-hidden">Теги: code, &amp;nbsp;, &amp;lt;, &amp;gt;.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>code</code></li><li><code>&amp;nbsp;</code></li><li><code>&amp;lt;</code></li><li><code>&amp;gt;</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task09.html">
+          <span class="num" aria-hidden="true">09</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 9. </span>Чарівні формули</span>
+          <span class="card-text">Математичні формули зі спеціальними символами.</span>
+          <span class="visually-hidden">Теги: &amp;sup2;, &amp;ne;, &amp;forall;, &amp;infin;.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>&amp;sup2;</code></li><li><code>&amp;ne;</code></li><li><code>&amp;forall;</code></li><li><code>&amp;infin;</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task10.html">
+          <span class="num" aria-hidden="true">10</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 10. </span>«Дивні» літери</span>
+          <span class="card-text">Абревіатури з розшифруванням у підказці при наведенні.</span>
+          <span class="visually-hidden">Теги: abbr, title, ul.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>abbr</code></li><li><code>title</code></li><li><code>ul</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task11.html">
+          <span class="num" aria-hidden="true">11</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 11. </span>Хімічні елементи</span>
+          <span class="card-text">Таблиця з заголовком і тілом, текстовими посиланнями та посиланнями-зображеннями.</span>
+          <span class="visually-hidden">Теги: table, thead, tbody, th, td, a.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>table</code></li><li><code>thead</code></li><li><code>tbody</code></li><li><code>th</code></li><li><code>td</code></li><li><code>a</code></li></ul>
+      </li>
+      <li>
+        <a class="card" href="task12.html">
+          <span class="num" aria-hidden="true">12</span>
+          <span class="card-title"><span class="visually-hidden">Завдання 12. </span>Запис на курси</span>
+          <span class="card-text">Форма з текстовими полями, перемикачами, багаторядковим полем і паролем; надсилання методом POST.</span>
+          <span class="visually-hidden">Теги: form, fieldset, input, textarea, button.</span>
+        </a>
+        <ul class="tags" aria-hidden="true"><li><code>form</code></li><li><code>fieldset</code></li><li><code>input</code></li><li><code>textarea</code></li><li><code>button</code></li></ul>
+      </li>
+      </ol>
+    </main>
+    <footer>Усі сторінки: HTML5, кодування UTF-8, перевірка html-validate без помилок.</footer>
+  </div>
+</body>
+</html>
