@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <!-- Основи вебдизайну: лабораторні роботи. Солодовніков Олександр, ІСОм-26з, 07.12.2026 -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Лабораторні роботи з дисципліни «Основи вебдизайну», Солодовніков Олександр, ІСОм-26з">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234338ca'/%3E%3Cpath d='M12 11l-5 5 5 5M20 11l5 5-5 5' stroke='white' stroke-width='2.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <title>Основи вебдизайну: лабораторні роботи</title>
+  <style>
+    :root { --bg: #f3f4f8; --surface: #ffffff; --border: #e2e5ee; --text: #1c2230; --muted: #5a6376; --primary: #4338ca;
+      --shadow: 0 1px 2px rgb(16 24 40 / 0.05), 0 8px 24px rgb(16 24 40 / 0.06); }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f1117; --surface: #171a23; --border: #2b3142; --text: #e8eaf0; --muted: #a0a8ba; --primary: #8b93f8;
+        --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.25); }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.5; color: var(--text); background: var(--bg); }
+    .page { max-width: 880px; margin: 0 auto; padding: 56px 20px 32px; }
+    .eyebrow { margin: 0 0 6px; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--primary); }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.15; letter-spacing: -0.02em; }
+    .subtitle { margin: 8px 0 32px; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+    .card { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 24px; color: inherit; text-decoration: none; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow); transition: border-color 0.15s, transform 0.15s; }
+    .card:hover { border-color: var(--primary); transform: translateY(-2px); }
+    .card:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+    .num { font-size: 13px; font-weight: 700; color: var(--primary); }
+    .title { font-size: 20px; font-weight: 700; }
+    .text { color: var(--muted); }
+    .more { margin-top: auto; padding-top: 8px; font-weight: 600; color: var(--primary); }
+    footer { margin-top: 32px; font-size: 13px; text-align: center; color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="eyebrow">ПНПУ імені В. Г. Короленка · ІСОм-26з</p>
+      <h1>Основи вебдизайну</h1>
+      <p class="subtitle">Лабораторні роботи студента Солодовнікова Олександра, 2026</p>
+    </header>
+    <main>
+      <ul class="grid">
+        <li>
+          <a class="card" href="lab1/">
+            <span class="num">Лабораторна робота 1</span>
+            <span class="title">React-застосунок «Мої нотатки»</span>
+            <span class="text">Додавання, видалення і позначка «Важливо», збереження в localStorage, світла і темна тема, адаптивний макет, автотести.</span>
+            <span class="more" aria-hidden="true">Відкрити застосунок →</span>
+          </a>
+        </li>
+        <li>
+          <a class="card" href="lab2/">
+            <span class="num">Лабораторна робота 2</span>
+            <span class="title">12 завдань з HTML</span>
+            <span class="text">Форматування тексту, зображення, списки, спеціальні символи, таблиця і форма за зразками із завдання.</span>
+            <span class="more" aria-hidden="true">Переглянути завдання →</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+    <footer>Солодовніков Олександр, ІСОм-26з, 2026</footer>
+  </div>
+</body>
+</html>
